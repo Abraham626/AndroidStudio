@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="verde">#FF2E7D32</color>
+    <color name="fondo">#FFF1F8E9</color>
+    <color name="borde">#FFD7DED3</color>
+    <color name="rojo">#FFD32F2F</color>
+    <color name="texto">#FF212121</color>
+    <color name="gris">#FF757575</color>
+</resources>

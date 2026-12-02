@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Shopping List</string>
+    <string name="titulo">Shopping list</string>
+    <string name="nombre_articulo">Item name</string>
+    <string name="nombre">Name</string>
+    <string name="cantidad">Quantity</string>
+    <string name="agregar">Add</string>
+    <string name="eliminar">Delete</string>
+    <string name="imagen">Image</string>
+    <string name="leche">Milk</string>
+    <string name="pan">Bread</string>
+    <string name="huevos">Eggs</string>
+    <string name="manzana">Apple</string>
+    <string name="platano">Banana</string>
+    <string name="tomate">Tomato</string>
+    <string name="queso">Cheese</string>
+    <string name="agua">Water</string>
+    <string name="menu_anadir">Add item</string>
+    <string name="menu_eliminar">Delete item</string>
+    <string name="elemento_anadido">Item added</string>
+    <string name="elemento_eliminado">Item deleted</string>
+</resources>
