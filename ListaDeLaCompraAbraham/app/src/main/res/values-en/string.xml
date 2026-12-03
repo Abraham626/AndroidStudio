@@ -19,4 +19,5 @@
     <string name="menu_eliminar">Delete item</string>
     <string name="elemento_anadido">Item added</string>
     <string name="elemento_eliminado">Item deleted</string>
+    <string name="rellena_campos">Fill in the name and quantity</string>
 </resources>

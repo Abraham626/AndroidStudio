@@ -9,6 +9,7 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ListView;
 import android.widget.Spinner;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -26,8 +27,9 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         ListView listView = findViewById(R.id.listView);
-        Spinner spinner = findViewById(R.id.spinner);
+        EditText etNombre = findViewById(R.id.etNombre);
         EditText etCantidad = findViewById(R.id.etCantidad);
+        Spinner spinner = findViewById(R.id.spinner);
         Button btnAgregar = findViewById(R.id.btnAgregar);
 
         // Productos del spinner con su imagen
@@ -46,13 +48,17 @@ public class MainActivity extends AppCompatActivity {
         listView.setAdapter(adapter);
         registerForContextMenu(listView);
 
+        // Nombre y cantidad de los EditText, imagen del producto elegido en el spinner
         btnAgregar.setOnClickListener(v -> {
+            String nombre = etNombre.getText().toString();
             String cantidad = etCantidad.getText().toString();
 
-            if (!cantidad.isEmpty()) {
+            if (!nombre.isEmpty() && !cantidad.isEmpty()) {
                 Item producto = (Item) spinner.getSelectedItem();
-                items.add(new Item(producto.getImageResId(), producto.getNombre(), Integer.parseInt(cantidad)));
+                items.add(new Item(producto.getImageResId(), nombre, Integer.parseInt(cantidad)));
                 adapter.notifyDataSetChanged();
+            } else {
+                Toast.makeText(this, getString(R.string.rellena_campos), Toast.LENGTH_SHORT).show();
             }
         });
     }
