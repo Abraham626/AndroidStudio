@@ -19,4 +19,5 @@
     <string name="menu_eliminar">Eliminar elemento</string>
     <string name="elemento_anadido">Elemento añadido</string>
     <string name="elemento_eliminado">Elemento eliminado</string>
+    <string name="rellena_campos">Rellena el nombre y la cantidad</string>
 </resources>
